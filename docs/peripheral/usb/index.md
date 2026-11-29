@@ -14,7 +14,7 @@ order: 2
 | 3 | [USB 描述符](/peripheral/usb/descriptors) | 描述符类型、字符串索引、端点描述符 |
 | 4 | [控制传输、标准请求与枚举](/peripheral/usb/requests) | SETUP 包、标准请求、设备状态、枚举过程 |
 | 5 | [等时传输：备用设置与同步](/peripheral/usb/isochronous) | 零带宽备用设置、同步类型、反馈端点 |
-| 6 | [USB 线路状态](/peripheral/usb/line-states) | J/K/SE0、复位、挂起、恢复 |
+| 6 | [USB 线路状态](/peripheral/usb/line-states) | J/K/SE0、复位、挂起、恢复，各种"软复位"的区别 |
 | 7 | [USB 高速眼图](/peripheral/usb/eye-diagram) | 高速信号质量测试 |
 | 8 | [USB 设备判断主机操作系统](/peripheral/usb/os-detect) | 综合应用：通过枚举行为判断主机系统 |
 | 9 | [USB 网卡：ECM、NCM 与 RNDIS](/peripheral/usb/cdc-network) | CDC 与 ECM / NCM / RNDIS 的关系、描述符、设备端网络协议栈 |
