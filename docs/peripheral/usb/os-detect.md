@@ -1,10 +1,10 @@
 ---
-title: 8. USB 设备判断主机操作系统
+title: 9. USB 设备判断主机操作系统
 date: 2026-11-19
-order: 8
+order: 9
 ---
 
-# 8. USB 设备判断主机操作系统
+# 9. USB 设备判断主机操作系统
 
 有些产品插到 Windows 上要枚举成 U 盘（MSC），插到 Linux 上要枚举成串口（CDC），这就需要设备自己判断主机是什么系统。本文以 esp_demos 中的示例 `examples/usb/device/usb_host_os_detect` 为例介绍原理。枚举和描述符的基础见 [USB 基础概念](/peripheral/usb/basics)、[USB 描述符](/peripheral/usb/descriptors)，`SET_CONFIGURATION` 等请求和设备状态见 [控制传输、标准请求与枚举](/peripheral/usb/requests)。
 

@@ -1,10 +1,10 @@
 ---
-title: 11. 高速中断端点的 bInterval
+title: 12. 高速中断端点的 bInterval
 date: 2026-11-24
-order: 11
+order: 12
 ---
 
-# 11. 高速中断端点的 bInterval
+# 12. 高速中断端点的 bInterval
 
 端点描述符各字段的完整说明见 [USB 描述符](/peripheral/usb/descriptors)，帧和微帧见 [包、事务与传输类型](/peripheral/usb/transfers)。
 

@@ -1,10 +1,10 @@
 ---
-title: 10. CDC 接收与 ZLP：CFG_TUD_CDC_RX_NEED_ZLP
+title: 11. CDC 接收与 ZLP：CFG_TUD_CDC_RX_NEED_ZLP
 date: 2026-11-24
-order: 10
+order: 11
 ---
 
-# 10. CDC 接收与 ZLP：CFG_TUD_CDC_RX_NEED_ZLP
+# 11. CDC 接收与 ZLP：CFG_TUD_CDC_RX_NEED_ZLP
 
 `CFG_TUD_CDC_RX_NEED_ZLP` 是 TinyUSB CDC 设备类的编译期宏，决定设备每次给批量 OUT 端点“挂”多长的接收：
 
