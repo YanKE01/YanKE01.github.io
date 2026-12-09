@@ -58,7 +58,7 @@ function walk(dir: string, depth: number): Item[] {
       items.push({
         text: meta.title,
         link: hasIndex ? toLink(path.join(full, 'index.md')) : undefined,
-        collapsed: false, // 默认展开，仍可手动折叠
+        collapsed: true, // 默认折叠；当前文章所在的分类由 VitePress 自动展开
         items: children,
         _order: meta.order,
       })

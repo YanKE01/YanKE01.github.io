@@ -294,7 +294,7 @@ Actor 的观测有两种模式，由 `actor_obs` 决定：
 | `rep_state`（默认） | 世界模型状态，68 维 | 仿真中训练 |
 | `proprio` | 真机传感器能读到的量，93 维 | **部署真机必须用这个** |
 
-本体观测和目标的具体组成见上文 [Actor 一节](#目标是什么)。`proprio` 模式的本体观测定义在 `tasks/env_cfgs.py` 的 `_sensor_actor_group`，目标窗口定义在 `representations.py`（`NUM_GOAL_FRAMES = 10`、`GOAL_FRAME_STRIDE = 5`）。
+本体观测和目标的具体组成见上文 [Actor 一节](#目标是什么-motion-任务)。`proprio` 模式的本体观测定义在 `tasks/env_cfgs.py` 的 `_sensor_actor_group`，目标窗口定义在 `representations.py`（`NUM_GOAL_FRAMES = 10`、`GOAL_FRAME_STRIDE = 5`）。
 
 `history_length` 默认为 1，即只用当前帧；大于 1 时必须是 `proprio` 模式。部署时 Actor 的输入 `obs` 就是 `[本体观测 93 × history_length, 目标 640]`。
 

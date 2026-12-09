@@ -24,7 +24,7 @@ order: 5
 
 常见的误解是"backbone 单独加载权重"。其实 `yoloe-26m-seg.pt` 里装的是**整个检测器**的权重，backbone 只是其中的第一段。
 
-**权重**就是每一层学到的数：卷积核、偏置、归一化统计量等。`.pt` 文件保存了网络结构和这些数（见 [.pt 文件里有什么](./pt-file)），加载时整个网络一起被还原，约 70 MB。
+**权重**就是每一层学到的数：卷积核、偏置、归一化统计量等。`.pt` 文件保存了网络结构和这些数（见 [.pt 文件里有什么](/nn/pt-file)），加载时整个网络一起被还原，约 70 MB。
 
 <div class="netlayers">
 <svg viewBox="0 0 760 270" role="img" aria-label="yoloe-26m-seg.pt 包含 backbone、neck、head 三段权重：图像经 backbone 提取特征，neck 融合多尺度，head 输出框、区域向量和掩码；文本编码器 mobileclip2_b.ts 是单独的文件">
